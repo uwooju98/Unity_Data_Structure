@@ -48,9 +48,3 @@ Unity Hub에서 저장소 루트를 프로젝트로 추가하고 각 기능의 `
 | 연결 리스트 | [LinkedList.unity](./Assets/LinkedList/Scenes/LinkedList.unity) |
 | 우선순위 큐 | [PriorityQueue.unity](./Assets/PriorityQueue/Scenes/PriorityQueue.unity) |
 | 트리 | [Tree.unity](./Assets/Tree/Scenes/Tree.unity) |
-
-## 검증 및 외부 리소스
-
-저장소에 테스트용 스크립트가 포함되어 있습니다. 모든 자료구조의 정확성 또는 성능을 검증한 완성 라이브러리는 아닙니다.
-
-현재 브랜치에서 PFStardust 폰트를 제거하고 해시 테이블 UI의 참조를 Pretendard로 교체했습니다. Pretendard 및 타일 스프라이트 등의 출처와 라이선스 고지는 별도로 정리할 예정입니다. 과거 Git 이력의 외부 리소스는 별도 검토 대상입니다.
